@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unforged Legends</title>
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/Assignments/UnforgedLegends/images/favicon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/Assignments/UnforgedLegends/images/favicon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/Assignments/UnforgedLegends/images/favicon.png"
+    />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="mainGridStyle.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div>
+      <div class="signOptions">
+        <a href="/Assignments/UnforgedLegends/signIn.html">Sign In</a>
+        <button>
+          <a href="/Assignments/UnforgedLegends/signUp.html">Sign Up</a>
+        </button>
+      </div>
+      <div class="mainScreen">
+        <div id="dropDownIcon">
+          <img
+            id="menu-icon"
+            src="/Assignments/UnforgedLegends/images/logoPlain.png"
+            height="100"
+            width="100"
+          />
+          <ul id="collapse-menu">
+            <li>
+              <a href="/Assignments/UnforgedLegends/main.html"> Main Menu </a>
+            </li>
+            <li>
+              <a href="/Assignments/UnforgedLegends/charConstructor.html">
+                Characters
+              </a>
+            </li>
+            <li>
+              <a href="/Assignments/UnforgedLegends/locations.html">
+                Locations
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div id="carouselExample" class="carousel slide">
+          <div class="carousel-inner">
+            <div>
+              <div class="carousel-item active">
+                <div>
+                  <img
+                    src="/Assignments/UnforgedLegends/images/charBarbarian.jpg"
+                    class="d-block w-100"
+                    alt="charBarbarian"
+                  />
+                  <div
+                    style="
+                      display: flex;
+                      flex-wrap: wrap;
+                      justify-content: space-between;
+                      gap: 10px;
+                    "
+                  >
+                    <table class="charTable">
+                      <tbody>
+                        <tr>
+                          <th scope="row">Strength</th>
+                          <td>20</td>
+                        </tr>
+                        <tr>
+                          <th scope="row">Agility</th>
+                          <td>10</td>
+                        </tr>
+                        <tr>
+                          <th scope="row">Intellect</th>
+                          <td>5</td>
+                        </tr>
+                        <tr>
+                          <th scope="row">Luck</th>
+                          <td>10</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                    <table class="charTable">
+                      <tbody>
+                        <tr>
+                          <th scope="row">HP</th>
+                          <td>50</td>
+                        </tr>
+                        <tr>
+                          <th scope="row">Mana</th>
+                          <td>10</td>
+                        </tr>
+                        <tr>
+                          <th scope="row">Energy</th>
+                          <td>20</td>
+                        </tr>
+                        <tr>
+                          <td>
+                            <div style="display: flex; gap: 3px">
+                              <div class="skill" id="dualWeaponsSkill">
+                                <img
+                                  src="/Assignments/UnforgedLegends/images/dualWeaponsSkill.ico"
+                                  alt=""
+                                /><span class="tooltiptext"
+                                  >Dual Weapons: Barbarian able use two
+                                  one-handed weapons in the same time</span
+                                >
+                              </div>
+                              <div class="skill" id="bloodlustSkill">
+                                <img
+                                  src="/Assignments/UnforgedLegends/images/bloodlustSkill.ico"
+                                  alt=""
+                                /><span class="tooltiptext"
+                                  >Bloodlust: The chance of a critical hit
+                                  increases proportionally to the amount of
+                                  health lost</span
+                                >
+                              </div>
+                            </div>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                    <span style="font-size: small">
+                      He grew up among swords and bonfires, knowing neither
+                      peace nor tranquility. Every step he took was in the
+                      bloody ashes of battle, every breath he took was a
+                      challenge to fate. A barbarian who lived his life in
+                      battle, he himself became their eternal shadow.
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="carousel-item">
+                <img
+                  src="/Assignments/UnforgedLegends/images/charArcher.jpg"
+                  class="d-block w-100"
+                  alt="charArcher"
+                />
+                <div
+                  style="
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: space-between;
+                    gap: 10px;
+                  "
+                >
+                  <table class="charTable">
+                    <tbody>
+                      <tr>
+                        <th scope="row">Strength</th>
+                        <td>5</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Agility</th>
+                        <td>20</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Intellect</th>
+                        <td>10</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Luck</th>
+                        <td>10</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <table class="charTable">
+                    <tbody>
+                      <tr>
+                        <th scope="row">HP</th>
+                        <td>20</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Mana</th>
+                        <td>20</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Energy</th>
+                        <td>40</td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <div style="display: flex; gap: 3px">
+                            <div class="skill" id="sharpEyeSkill">
+                              <img
+                                src="/Assignments/UnforgedLegends/images/sharpEyeSkill.ico"
+                                alt=""
+                              /><span class="tooltiptext"
+                                >Sharp Eye: Increases hit chance by 10%</span
+                              >
+                            </div>
+                            <div class="skill" id="increaseAgilitySkill">
+                              <img
+                                src="/Assignments/UnforgedLegends/images/increaseAgilitySkill.ico"
+                                alt=""
+                              /><span class="tooltiptext"
+                                >Increase Agility: Passively increases Agility
+                                by 5</span
+                              >
+                            </div>
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <span style="font-size: small">
+                    Her beauty was a blade in the grim wilds. Her bow of
+                    petrified darkness sang a single, fatal note. She hunted
+                    things that gnawed at the world's roots, each kill a
+                    fleeting respite from an eternity of ice
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="carousel-item">
+                <img
+                  src="/Assignments/UnforgedLegends/images/charRogue.jpg"
+                  class="d-block w-100"
+                  alt="charRogue"
+                />
+                <div
+                  style="
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: space-between;
+                    gap: 10px;
+                  "
+                >
+                  <table class="charTable">
+                    <tbody>
+                      <tr>
+                        <th scope="row">Strength</th>
+                        <td>10</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Agility</th>
+                        <td>15</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Intellect</th>
+                        <td>5</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Luck</th>
+                        <td>15</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <table class="charTable">
+                    <tbody>
+                      <tr>
+                        <th scope="row">HP</th>
+                        <td>25</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Mana</th>
+                        <td>10</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Energy</th>
+                        <td>30</td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <div style="display: flex; gap: 3px">
+                            <div class="skill" id="sneakyStealSkill">
+                              <img
+                                src="/Assignments/UnforgedLegends/images/sneakyStealSkill.ico"
+                                alt=""
+                              /><span class="tooltiptext"
+                                >Sneaky Steal: The chance of a successful theft
+                                is increased by 10%</span
+                              >
+                            </div>
+                            <div class="skill" id="stealthSkill">
+                              <img
+                                src="/Assignments/UnforgedLegends/images/stealthSkill.ico"
+                                alt=""
+                              /><span class="tooltiptext"
+                                >Twillight cover: During twilight, the
+                                character's visibility is the same as at
+                                night</span
+                              >
+                            </div>
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <span style="font-size: small">
+                    A phantom in the city's underbelly, her smile was a shiv in
+                    the dark. Shadows bowed to their queen as she moved, driven
+                    by the cold chime of coin and the thrill of the take. Her
+                    heart, traded for a heavier purse, felt only the warmth of
+                    another's spilled blood
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="carousel-item">
+                <img
+                  src="/Assignments/UnforgedLegends/images/charWizzard.jpg"
+                  class="d-block w-100"
+                  alt="charWizzard"
+                />
+                <div
+                  style="
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: space-between;
+                    gap: 10px;
+                  "
+                >
+                  <table class="charTable">
+                    <tbody>
+                      <tr>
+                        <th scope="row">Strength</th>
+                        <td>10</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Agility</th>
+                        <td>5</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Intellect</th>
+                        <td>20</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Luck</th>
+                        <td>10</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <table class="charTable">
+                    <tbody>
+                      <tr>
+                        <th scope="row">HP</th>
+                        <td>25</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Mana</th>
+                        <td>40</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Energy</th>
+                        <td>20</td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <div style="display: flex; gap: 3px">
+                            <div class="skill" id="dualWeaponsSkill">
+                              <img
+                                src="/Assignments/UnforgedLegends/images/extraLuckSkill.ico"
+                                alt=""
+                              /><span class="tooltiptext"
+                                >Under construction</span
+                              >
+                            </div>
+                            <div class="skill" id="bloodlustSkill">
+                              <img
+                                src="/Assignments/UnforgedLegends/images/extraLuckSkill.ico"
+                                alt=""
+                              /><span class="tooltiptext"
+                                >Under construction</span
+                              >
+                            </div>
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <span style="font-size: small">
+                    In humble robes, he moved with the patience of stone, having
+                    learned the world's silent language. His power was a whisper
+                    that root and star alike chose to obey, for he understood
+                    the sacred law woven into all things
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+        <img
+          style="position: absolute; bottom: -30px; left: 0; width: 20%"
+          src="/Assignments/UnforgedLegends/images/fire.gif"
+          alt=""
+        />
+        <img
+          style="position: absolute; bottom: -30px; right: 0; width: 20%"
+          src="/Assignments/UnforgedLegends/images/fire.gif"
+          alt=""
+        />
+
+        <div class="hint">
+          Hint:
+          <div id="randomHint">&emsp;Barbarian class can use two weapons</div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
